@@ -1,0 +1,20 @@
+REMOTE WORK POLICY
+
+Eligibility:
+Employees who have completed 6 months with the company can apply for remote work.
+
+Work Model:
+The standard hybrid model is 3 days in the office and 2 days remote each week.
+Tuesday and Wednesday are mandatory office days for all teams.
+Fully remote work needs written approval from the department head and HR.
+
+Working Hours:
+Core hours are 11:00 AM to 4:00 PM. Everyone must be available during these hours.
+Employees must be reachable on Slack and email during working hours.
+
+Equipment:
+The company provides a laptop. A monthly internet allowance of 1,000 rupees is paid to employees working remotely for 8 or more days per month.
+
+Security:
+Always use the company VPN when working remotely.
+Never work on company documents from public computers.
